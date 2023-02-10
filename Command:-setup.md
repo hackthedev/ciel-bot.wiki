@@ -4,6 +4,11 @@ Using this command, you can setup the notification channel for the bot on your s
 
 <br>
 
+## Permissions
+* Administrator
+
+<br>
+
 ## Arguments
 * Channel
   * #Channel Mention
