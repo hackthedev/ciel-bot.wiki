@@ -5,14 +5,14 @@ Description
 <br>
 
 ## Permissions
-* -
+* 0
 
 <br>
 
 ## Arguments
-* -
-  * -
-  * -
+* 0
+  * 0
+  * 0
 
 <br>
 
