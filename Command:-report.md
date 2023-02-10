@@ -1,6 +1,6 @@
 ## +report @User Reason
 
-Used to report users to the server admins
+Used to report users to the server admins. Will send the report notification to the server default channel. After <u>3</u> reports, the user gets automatically muted/timed out.
 
 <br>
 
