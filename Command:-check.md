@@ -1,6 +1,6 @@
-## +check @User
+## +check <@User|ID>
 
-Used to get the stats of a user. This includes report, kick and ban count. As of right now, only the report count was implemented. More follow soon.
+Used to get the stats of a user. This includes report, kick and ban count. As of right now, only the report count and ban count was implemented. More follow soon.
 
 <br>
 
