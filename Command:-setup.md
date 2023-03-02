@@ -1,6 +1,6 @@
-## +setup #Channel
+## +setup <option> <value>
 
-Using this command, you can setup the notification channel for the bot on your server. This <u>will be used</u> so that when for example a blacklisted user joins and gets automatically banned, you get a notification. As of right now, this was not implemented <u>yet</u>
+This command is used to change or setup different settings for your server.
 
 <br>
 
@@ -9,12 +9,64 @@ Using this command, you can setup the notification channel for the bot on your s
 
 <br>
 
-## Arguments
-* Channel
-  * #Channel Mention
-  * Channel Id
+## Arguments (Option -> Value)
 
-<br>
+
+### Default Message Channel
+To setup the default notification channel for the bot.<br>
+`+setup message #staff-talk`
+```
+* message
+   * #Channel Mention
+```
+<br><br>
+
+
+
+### max. Account Bans
+This will set the limit of bans a account is allowed to have based on the [statistics](#)<br>
+`+setup maxBan 10`
+```
+* maxBan
+   * Numeric (1,2,3,...)
+```
+<br><br>
+
+
+### max. Account Kicks
+This will set the limit of kicks a account is allowed to have based on the [statistics](#)<br>
+`+setup maxKick 10`
+```
+* maxKick
+   * Numeric (1,2,3,...)
+```
+<br><br>
+
+
+
+### max. Account Reports
+This will set the limit of reports a account is allowed to have based on the [statistics](#)<br>
+`+setup maxReport 10`
+```
+* maxReport
+   * Numeric (1,2,3,...)
+```
+<br><br>
+
+
+
+
+### max. Account Reports
+Using the following command you can enable auto ban users who exceed in either the ban, kick or report count.<br>
+`+setup banOnExceed 1`
+```
+* banOnExceed
+   * <0|1> (0 = off, 1 = on)
+```
+<br><br>
+
+
+
 
 ## Examples
 ```
