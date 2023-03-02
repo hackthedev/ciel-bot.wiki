@@ -101,12 +101,3 @@ If banning young accounts is something you dont want to enable, you can enable a
 ```
 <br><br>
 
-
-
-
-
-## Examples
-```
- +setup #Channel
- +setup 12345678
-```
