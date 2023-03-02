@@ -12,6 +12,8 @@
     * [setup](https://github.com/hackthedev/ciel-bot/wiki/Command:-setup)
     * [settings](https://github.com/hackthedev/ciel-bot/wiki/Command:-settings)
     * [check](https://github.com/hackthedev/ciel-bot/wiki/Command:-check)
+    * [wipe](https://github.com/hackthedev/ciel-bot/wiki/Command:-wipe)
+    * [altcheck](https://github.com/hackthedev/ciel-bot/wiki/Command:-altcheck)
 
 
    </details>
