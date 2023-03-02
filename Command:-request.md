@@ -24,6 +24,6 @@ This is used by server admins to request a user to be blacklisted permanently ac
 
 ## Examples
 ```
-+request @User Joined and spamed nsfw
++request @User Joined and spammed nsfw
 +request 123456 Posting illegal content
 ```
