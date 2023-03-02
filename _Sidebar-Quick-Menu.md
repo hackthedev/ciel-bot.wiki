@@ -2,7 +2,7 @@
 * [Home](https://github.com/hackthedev/matlab/wiki/)
 
 
-* <details>
+* <details open>
   <summary>Commands</summary>
 
     <!-- Report -->
