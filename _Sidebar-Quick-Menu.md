@@ -5,13 +5,13 @@
 * <details>
   <summary>Commands</summary>
 
-	<!-- Report -->
-	* [report](#)
-        * [ban](#)
-        * [request](#)
-        * [setup](#)
-        * [settings](#)
-        * [check](#)
+    <!-- Report -->
+    * [report](https://github.com/hackthedev/ciel-bot/wiki/Command:-report)
+    * [ban](https://github.com/hackthedev/ciel-bot/wiki/Command:-ban)
+    * [request](https://github.com/hackthedev/ciel-bot/wiki/Command:-request)
+    * [setup](https://github.com/hackthedev/ciel-bot/wiki/Command:-setup)
+    * [settings](https://github.com/hackthedev/ciel-bot/wiki/Command:-settings)
+    * [check](https://github.com/hackthedev/ciel-bot/wiki/Command:-check)
 
 
    </details>
