@@ -56,7 +56,7 @@ This will set the limit of reports a account is allowed to have based on the [st
 
 
 
-### max. Account Reports
+### Automatically ban Accounts who exceed statistic counter
 Using the following command you can enable auto ban users who exceed in either the ban, kick or report count.<br>
 `+setup banOnExceed 1`
 ```
@@ -64,6 +64,43 @@ Using the following command you can enable auto ban users who exceed in either t
    * <0|1> (0 = off, 1 = on)
 ```
 <br><br>
+
+
+
+### Min. Account Age
+The following command lets you setup the minimum account age of a user <u>in days</u><br>
+`+setup minAccAge 10`
+```
+* minAccAge
+   * Numeric (1,2,3,4...) [days]
+```
+<br><br>
+
+
+
+
+### Auto Ban Young Accounts
+Lets you enable the automatic ban of accounts that are younger than the specified limit used with `minAccAge`</u><br>
+`+setup banOnMinAccAge 0`
+```
+* banOnMinAccAge
+   * <0|1> (0 = off, 1 = on)
+```
+<br><br>
+
+
+
+
+
+### Auto Mute Young Accounts
+If banning young accounts is something you dont want to enable, you can enable a auto timeout so you can investigate the account yourself and then decide to either ban the user or not</u><br>
+`+setup timeoutOnMinAccAge 1`
+```
+* timeoutOnMinAccAge 
+   * <0|1> (0 = off, 1 = on)
+```
+<br><br>
+
 
 
 
