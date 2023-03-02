@@ -1,4 +1,4 @@
-## +report @User Reason
+## +report <@User|ID> Reason
 
 Used to report users to the server admins. Will send the report notification to the server default channel. After <u>3</u> reports, the user gets automatically muted/timed out.
 
@@ -13,6 +13,7 @@ Used to report users to the server admins. Will send the report notification to 
 * User
   * @Mention
   * User Id
+* Reason
 
 <br>
 
