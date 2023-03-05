@@ -14,6 +14,7 @@
     * [check](https://github.com/hackthedev/ciel-bot/wiki/Command:-check)
     * [wipe](https://github.com/hackthedev/ciel-bot/wiki/Command:-wipe)
     * [altcheck](https://github.com/hackthedev/ciel-bot/wiki/Command:-altcheck)
+    * [web](https://github.com/hackthedev/ciel-bot/wiki/Command:-web)
 
 
    </details>
