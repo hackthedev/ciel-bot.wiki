@@ -66,6 +66,26 @@ Using the following command you can enable auto ban users who exceed in either t
 <br><br>
 
 
+### Automatically timeout Accounts who exceed statistic counter
+Using the following command you can enable auto timeout users who exceed in either the ban, kick or report count.<br>
+`+setup timeoutOnExceed 1`
+```
+* timeoutOnExceed 
+   * <0|1> (0 = off, 1 = on)
+```
+<br><br>
+
+### Set role to bypass statistic counter
+Using the following command you can set a role which the statistic counter will ignore<br>
+`+setup bypassRole 123456789`
+```
+* bypassRole 
+   * RoleID
+   * @Role (only works in discord)
+```
+<br><br>
+
+
 
 ### Min. Account Age
 The following command lets you setup the minimum account age of a user <u>in days</u><br>
