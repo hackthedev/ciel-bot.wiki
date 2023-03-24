@@ -14,10 +14,11 @@ This command is used to change or setup different settings for your server.
 
 ### Default Message Channel
 To setup the default notification channel for the bot.<br>
-`+setup message #staff-talk`
+`+setup notificationChannelId #staff-talk`
 ```
-* message
+* notificationChannelId
    * #Channel Mention
+   * Channel ID
 ```
 <br><br>
 
